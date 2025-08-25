@@ -1,0 +1,114 @@
+
+Concepts of Operating System Assignment 2
+Part A
+What will the following commands do?
+
+1. echo "Hello, World!"
+Answer:Output "Hello, World!" to the terminal.
+
+2. name="Productive"
+Answer: Assigns "Productive" to the variable `name`.
+
+3. touch file.txt
+Answer:Creates a new empty file or updates the timestamp.
+
+4. ls -a
+Answer: Lists all files and directories, including hidden ones.
+
+5. rm file.txt
+Answer: Deletes the file `file.txt`.
+
+6. cp file1.txt file2.txt
+Answer: Copies `file1.txt` to `file2.txt`.
+
+7. mv file.txt /path/to/directory/
+Answer: Moves `file.txt` to the specified directory.
+
+8. chmod 755 script.sh
+Answer:Changes permissions to `rwxr-xr-x`.
+
+9. grep "pattern" file.txt
+Answer: Searches for "pattern" in `file.txt`.
+
+10. kill PID
+Answer: Terminates the process with the specified PID.
+
+11. mkdir mydir && cd mydir && touch file.txt && echo "Hello, World!" > file.txt && cat file.txt
+Answer: Creates a directory, changes into it, creates a file, writes "Hello, World!" to it, and outputs the file contents.
+
+12. ls -l | grep "txt"
+Answer: Lists files in detail and filters lines containing "txt".
+
+13. cat file1.txt file2.txt | sort | uniq
+Answer: Concatenates files, sorts, and removes duplicates.
+
+14. grep -r "pattern" /path/to/directory/
+Answer: Recursively searches for "pattern" in the specified directory.
+
+15. cat file1.txt file2.txt | sort | uniq -d
+Answer: Concatenates files, sorts, and shows duplicate lines.
+
+16. chmod 644 file.txt
+Answer: Changes permissions to `rw-r--r--`.
+
+17. cp -r source_directory destination_directory
+Answer: Recursively copies `source_directory` to `destination_directory`.
+
+18. _find /path/to/search -name "_.txt"
+Answer: Searches for files with the `.txt` extension in the specified path.
+
+19. chmod u+x file.txt
+Answer: Adds execute permission for the owner.
+
+20. echo $PATH
+Answer: Outputs the value of the `PATH` environment variable.
+
+
+
+
+Identify True or False:
+
+1. ls is used to list files and directories in a directory.
+true
+
+2. mv is used to move files and directories.
+true
+
+3. cd is used to copy files and directories.
+false
+
+4. pwd stands for "print working directory" and displays the current directory.
+true
+
+5. grep is used to search for patterns in files.
+true
+
+6. chmod 755 file.txt gives read, write, and execute permissions to the owner, and read and execute
+permissions to group and others.
+false
+
+7. mkdir -p directory1/directory2 creates nested directories, creating directory2 inside directory1
+if directory1 does not exist.
+true
+
+8. rm -rf file.txt deletes a file forcefully without confirmation.
+true
+
+
+Identify the Incorrect Commands:
+
+1. chmodx is used to change file permissions.
+Incorrect 
+
+2. cpy is used to copy files and directories.
+Incorrect
+
+3. mkfile is used to create a new file.
+Incorrect
+
+4. catx is used to concatenate files.
+Incorrect
+
+5. rn is used to rename files.
+Incorrect
+  
